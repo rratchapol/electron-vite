@@ -1,21 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Loading...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connection unavailable</title>
   <style>
+    :root {
+      color: #1f2937;
+      background: #f6f7f9;
+      font-family: Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      min-height: 100vh;
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f0f0f0;
+      padding: 24px;
+    }
+
+    main {
+      width: min(100%, 420px);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0 0 24px;
+      color: #4b5563;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    a {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 700;
+      padding: 0 18px;
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-  <h2>Loading application...</h2>
+  <main>
+    <h1>Connection unavailable</h1>
+    <p>The desktop app could not load the web app. Check your connection, then try again.</p>
+    <a href="https://pomodoro-dragon.vercel.app">Retry</a>
+  </main>
 </body>
 </html>
